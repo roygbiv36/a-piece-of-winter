@@ -2,7 +2,7 @@
 
 A ton of ice, a trout in it, and a long way down.
 
-A block has been sawn out of a frozen lake. It is to go to the hottest town there is, before it melts. This is the first ride: down the old timber slide to the ice house on the river. Push it over the edge, and it gets away from you. The trout has been in there since November and sees everything. The game is still being made; Ambrose Thaw, who holds the rope, is not in it yet.
+A block has been sawn out of a frozen lake. It is to go to the hottest town there is, before it melts. This is the first ride: down the old timber slide to the ice house on the river. Push it over the edge, and it gets away from you. The trout has been in there since November and sees everything. At the end of the rope hangs Ambrose Thaw, ice man, who only wanted to give it a push. The game is still being made.
 
 **Play: https://roygbiv36.github.io/a-piece-of-winter/**
 
