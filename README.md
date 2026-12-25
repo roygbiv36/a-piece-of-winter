@@ -6,8 +6,6 @@ A block has been sawn out of a frozen lake. It is to go to the hottest town ther
 
 **Play: https://roygbiv36.github.io/a-piece-of-winter/**
 
-**If nothing happens after your first press:** wait a few seconds. After loading, the block can stand still for a while. That is our mistake, not yours, and the cure is being tested (25 December 2026).
-
 | | Keyboard and mouse | Controller | Touch |
 |---|---|---|---|
 | Push, at the top | Any key, or the mouse button | Any button | A finger anywhere |
